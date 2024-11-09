@@ -1,7 +1,7 @@
 import { createContext, useDebugValue, useEffect, useState } from "react";
 import axios from 'axios'
 import { toast } from "react-toastify";
-import { useFetcher } from "react-router-dom";
+// import { useFetcher } from "react-router-dom";
 
 export const AppContext = createContext();
 
@@ -12,6 +12,7 @@ const AppContextProvider = (props) => {
     const [doctors,setDoctorsData] = useState([]);
     // const [token,setToken] = useState(localStorage.getItem('token') ? localStorage.getItem('token') : false)
     const token = 'REMOVED'
+    // const token = ''
     
     const loadUserProfileData = async () => {
         try {
