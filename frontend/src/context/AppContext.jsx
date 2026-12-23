@@ -11,8 +11,6 @@ const AppContextProvider = (props) => {
     const [userData,setUserData] = useState(false);
     const [doctors,setDoctorsData] = useState([]);
     const [token,setToken] = useState(localStorage.getItem('token') ? localStorage.getItem('token') : false)
-    // const token = 'REMOVED'
-    // const token = ''
     
     const loadUserProfileData = async () => {
         try {
